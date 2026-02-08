@@ -7,7 +7,7 @@ const MESSAGES: string[] = [
   "Today is a special day babe 💕",
   "9th of February 2026",
   "You've grown so much since 2025",
-  "I'm so proud of you",git branch -M main
+  "I'm so proud of you",
   "I love you so much",
   "Happy Birthday babe💕",
 ];
